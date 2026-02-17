@@ -9,7 +9,7 @@ print("grades:",grades)
 print("backup:",backup)
 
 new_list=backup+([100,95])
-print("with+:",new_list)
+print("new list:",new_list)
 
 backup.extend([100,95])
-print("with extend:",backup)
+print("new list extend:",backup)
